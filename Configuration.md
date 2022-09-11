@@ -1,1 +1,2 @@
-# Configuration
+# GitHub
+The default source for programs and libraries is our [GitHub organisation](https://github.com/mc-cc-scripts). If you want to use your own instead, you can change the user name in the configuration.
