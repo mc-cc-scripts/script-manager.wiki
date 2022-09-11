@@ -1,1 +1,1 @@
-Anything missing or unclear? Feel free to create an [issue](https://github.com/mc-cc-scripts/script-manager/issues)!
+Anything missing or unclear? Feel free to create an [issue](https://github.com/mc-cc-scripts/script-manager/issues).
