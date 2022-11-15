@@ -26,4 +26,4 @@ If called without argument, this command will print a list of all available conf
 Makes an API call to update the local list of available programs and libraries to be installed. Also refreshs autocomplete.
 # help
 Prints information for every available command of called without arguments.
-- **&lt;name&gt; - Prints the information to a given command.
+- **&lt;name&gt;** - Prints the information to a given command.
